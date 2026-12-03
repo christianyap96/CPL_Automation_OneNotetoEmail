@@ -13,7 +13,6 @@ OneNote page ──► Flow 1: build + send email ──► Outlook rule ──�
 | **Flow 1 — OneNote to Email** | Reads the latest page in a OneNote section, builds a branded HTML report email, and sends it | [docs/onenote-to-email.md](docs/onenote-to-email.md) |
 | **Flow 2 — Email to SharePoint** | Watches an Outlook folder and saves attachments (or the email itself as `.html`) to a SharePoint library | [docs/step-by-step.md](docs/step-by-step.md) |
 
-![Flow overview](docs/images/flow-overview.png)
 
 ## Flow 1: OneNote to Email
 
